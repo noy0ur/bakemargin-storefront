@@ -1,0 +1,29 @@
+Ingredient,Pack quantity (g),Pack price INR,Used quantity (g),Cost INR
+Flour,1000,60,250,15
+Sugar,1000,50,200,10
+Butter,500,300,200,120
+Chocolate,500,250,100,50
+Other costs,,,,
+Labour,,,,105
+Packaging,,,,60
+Overhead,,,,40
+Total batch cost,,,,400
+Sellable units,,,,10
+Target margin percent,,,,30
+Minimum batch selling price INR,,,,571.43
+Minimum unit selling price INR,,,,57.15
+
+Blank worksheet (use consistent units)
+Ingredient,Pack quantity,Pack price INR,Used quantity,Cost INR
+,,,,
+,,,,
+,,,,
+Labour,,,,
+Packaging,,,,
+Overhead,,,,
+Total batch cost,,,,
+Sellable units,,,,
+Target margin percent,,,,
+Minimum unit selling price INR,,,,
+
+Instructions: ingredient cost = pack price times used quantity divided by pack quantity. Unit price = total cost divided by sellable units divided by (1 minus target margin as decimal). Round up to nearest paisa. Example excludes tax and payment fees. Values are illustrative and not live ingredient prices. This CSV is a manual worksheet without automatic formulas.
